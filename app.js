@@ -6,7 +6,7 @@
     : /Android/.test(ua) ? 'android'
     : /Macintosh|Mac OS X/.test(ua) ? 'mac'
     : /Windows/.test(ua) ? 'windows'
-    : null;
+    : 'web'; // anything else (Linux, ChromeOS...): the browser version
   if (!p) return;
   var card = document.querySelector('.card[data-platform="' + p + '"]');
   if (!card) return;

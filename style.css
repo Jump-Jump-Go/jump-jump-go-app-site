@@ -86,10 +86,12 @@ h2 { text-align: center; font-size: 28px; margin: 48px 0 4px; }
 .note { text-align: center; color: var(--muted); margin: 0 0 24px; }
 
 .cards {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* an odd last row sits in the middle */
   gap: 16px;
 }
+.cards .card { flex: 0 1 calc((100% - 64px) / 5); }
 
 .card {
   position: relative;
@@ -170,13 +172,13 @@ footer p { margin: 4px 0; }
 .small { color: var(--muted); font-size: 13px; }
 
 @media (max-width: 900px) {
-  .cards { grid-template-columns: repeat(2, 1fr); }
+  .cards .card { flex-basis: calc((100% - 16px) / 2); }
   .shots { grid-template-columns: 1fr; max-width: 560px; margin-left: auto; margin-right: auto; }
 }
 
 @media (max-width: 460px) {
   .hero { padding-top: 48px; }
-  .cards { grid-template-columns: 1fr; }
+  .cards .card { flex-basis: 100%; }
   .card { flex-direction: row; text-align: left; flex-wrap: wrap; column-gap: 14px; padding: 18px; }
   .card .logo { width: 36px; height: 36px; }
   .card h3 { margin: 0; }

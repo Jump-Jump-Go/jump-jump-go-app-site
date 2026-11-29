@@ -10,5 +10,5 @@
     { "from": "challenge.webp", "to": "assets/shot-level10.webp" },
     { "from": "flag-clean.webp", "to": "assets/shot-board.webp", "crop": [0.14, 0.28, 1, 1] }
   ],
-  "og": { "background": "challenge-clean.webp", "title": "Jump Jump Go", "subtitle": "iPhone · iPad · Android · Mac · Windows", "to": "assets/og.jpg" }
+  "og": { "background": "challenge-clean.webp", "title": "Jump Jump Go", "subtitle": "iPhone · iPad · Android · Mac · Windows · Web", "to": "assets/og.jpg" }
 }
