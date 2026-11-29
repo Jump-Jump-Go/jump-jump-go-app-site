@@ -1,0 +1,14 @@
+{
+  "$comment": "What this site takes from jump-jump-go-core (tools/sync_from_core.py). Don't edit those files by hand: change them in core.",
+  "icons": {
+    "rounded-512.png": "assets/icon-512.png",
+    "apple-touch-icon.png": "assets/apple-touch-icon.png",
+    "favicon-32.png": "assets/favicon.png"
+  },
+  "screenshots": [
+    { "from": "chests.webp", "to": "assets/shot-chests.webp" },
+    { "from": "challenge.webp", "to": "assets/shot-level10.webp" },
+    { "from": "flag-clean.webp", "to": "assets/shot-board.webp", "crop": [0.14, 0.28, 1, 1] }
+  ],
+  "og": { "background": "challenge-clean.webp", "title": "Jump Jump Go", "subtitle": "iPhone · iPad · Android · Mac · Windows", "to": "assets/og.jpg" }
+}
